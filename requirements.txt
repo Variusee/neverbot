@@ -1,0 +1,4 @@
+discord.py==2.7.1
+Pillow>=10.1,<13
+numpy>=1.26,<3
+python-dotenv>=1,<2
